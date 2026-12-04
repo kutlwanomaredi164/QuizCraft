@@ -1,0 +1,8 @@
+{
+  "name": "Remix QuizCraft AI",
+  "description": "Transform study materials and documents into interactive multiple-choice quizzes with AI-generated distractors, round progression, and instant feedback.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
